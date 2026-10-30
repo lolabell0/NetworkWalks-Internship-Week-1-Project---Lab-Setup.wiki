@@ -1,0 +1,3 @@
+This project details the complete configuration of a dedicated virtualized lab designed for ethical hacking and penetration testing. Using Oracle VM VirtualBox and Kali Linux, this sandbox provides a controlled environment where security professionals and students can execute reconnaissance, network mapping, and vulnerability scanning safely.
+
+By setting up an isolated virtual network, all traffic remains contained locally, ensuring safe experimentation without risking external infrastructure.
